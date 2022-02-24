@@ -16,3 +16,13 @@
 - eslint (dev)
 - styled-components
 - redux
+
+## node (16.14.0)
+
+[https://nodejs.org/ko/](https://nodejs.org/ko/)
+
+## npm (8.5.1)
+
+```cmd
+npm i -g npm
+```
